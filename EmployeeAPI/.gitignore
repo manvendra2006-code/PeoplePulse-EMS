@@ -1,0 +1,50 @@
+# Compiled class & build outputs
+target/
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Logs
+*.log
+logs/
+
+# Environment & local secrets
+.env
+.env.local
+application-local.properties
+
+# IDE & Editor files
+.classpath
+.project
+.factorypath
+.settings/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Maven wrapper jar (if generated locally)
+.mvn/wrapper/maven-wrapper.jar
+
+# BlueJ / Mobile Tools / JVM crash logs
+*.ctxt
+.mtj.tmp/
+hs_err_pid*
+replay_pid*
+
+# Frontend dependencies & local H2 data
+frontend/node_modules/
+data/
